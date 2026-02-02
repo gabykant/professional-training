@@ -10,9 +10,10 @@ This repository contains my professional certifications and course completions r
 - Introduction to Serverless Development
 - Getting started with DevOps on AWS
 - Deploying Application with AWS Elastic Beanstack
+- Introduction to AWS Identity and Access Management (IAM)
 
 ## DevOps
 
-- Kubernetes Fundamentals
+- Kubernetes & Cloud Native Essentials (LFS250)
 
 All certificates are available as downloadable PDFs.
